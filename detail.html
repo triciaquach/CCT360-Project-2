@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>About Studio Ghibli | The Ghibli Gallery</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a class="brand" href="index.html">The Ghibli Gallery</a>
+
+        <button id="menuOpen" class="menu-open" aria-label="Open navigation">
+            Menu
+        </button>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="detail.html" aria-current="page">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="actions">
+            <button id="themeToggle" aria-pressed="false">
+                Dark mode
+            </button>
+
+            <span class="badge" aria-live="polite">
+                Saved: <span id="savedCount">0</span>
+            </span>
+        </div>
+
+    </header>
+
+    <dialog id="menu" class="dialog">
+
+        <nav aria-label="Mobile navigation">
+            <a href="index.html">Home</a>
+            <a href="detail.html" aria-current="page">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button id="menuClose">Close menu</button>
+
+    </dialog>
+
+    <main class="container">
+
+        <h1>About Studio Ghibli</h1>
+
+        <p class="lead">
+            Discover the history, creativity and magic behind one of
+            the world's most beloved animation studios.
+        </p>
+
+        <div class="row detail-layout">
+
+            <section class="md:col-8">
+
+                <h2>Our Story</h2>
+
+                <img class="about-image"
+                     src="images/studioghiblimain.jpg"
+                     alt="Studio Ghibli animated landscape">
+
+                <p>
+                    Studio Ghibli is a Japanese animation studio founded
+                    in 1985 by Hayao Miyazaki, Isao Takahata and Toshio
+                    Suzuki. The studio is internationally recognized for
+                    its beautiful animation, imaginative storytelling
+                    and memorable characters.
+                </p>
+
+                <p>
+                    Through films such as Spirited Away, My Neighbor
+                    Totoro and Howl's Moving Castle, Studio Ghibli has
+                    captured the hearts of audiences around the world.
+                    Its films often explore themes of nature, friendship,
+                    childhood, identity and personal growth.
+                </p>
+
+                <h2>Animation and Storytelling</h2>
+
+                <p>
+                    Studio Ghibli is known for its detailed hand-drawn
+                    animation, expressive characters and breathtaking
+                    environments. Its films combine fantasy with
+                    everyday experiences, creating stories that appeal
+                    to audiences of all ages.
+                </p>
+
+                <button id="readMore"
+                        aria-expanded="false"
+                        aria-controls="extra"
+                        class="btn-solid theme-primary">
+                    Read more
+                </button>
+
+                <div id="extra" hidden>
+
+                    <p>
+                        Many Studio Ghibli films highlight the importance
+                        of protecting nature and understanding the
+                        relationship between humans and their environment.
+                        The studio also frequently features independent
+                        and courageous female protagonists.
+                    </p>
+
+                    <p>
+                        Studio Ghibli has received international
+                        recognition for its contributions to animation.
+                        Spirited Away and The Boy and the Heron both
+                        received Academy Awards for Best Animated Feature.
+                    </p>
+
+                </div>
+                
+                <h2>Frequently Asked Questions</h2>
+
+                <details class="accordion">
+                    <summary>When was Studio Ghibli founded?</summary>
+                    <p>Studio Ghibli was founded in 1985 in Japan.</p>
+                </details>
+
+                <details class="accordion">
+                    <summary>Who founded Studio Ghibli?</summary>
+                    <p>
+                        The studio was founded by Hayao Miyazaki,
+                        Isao Takahata and Toshio Suzuki.
+                    </p>
+                </details>
+
+                <details class="accordion">
+                    <summary>What are some popular Studio Ghibli films?</summary>
+                    <p>
+                        Popular films include Spirited Away, My Neighbor
+                        Totoro, Ponyo, Princess Mononoke and Howl's
+                        Moving Castle.
+                    </p>
+                </details>
+
+                <details class="accordion">
+                    <summary>Can I save my favourite films?</summary>
+                    <p>
+                        Yes! Visit the homepage and select the Save
+                        button on any film in the gallery.
+                    </p>
+                </details>
+
+                <details class="accordion">
+                    <summary>Is this an official Studio Ghibli website?</summary>
+                    <p>
+                        No. The Ghibli Gallery is an unofficial student
+                        project created to celebrate Studio Ghibli films.
+                    </p>
+                </details>
+
+            </section>
+
+            <aside class="md:col-4">
+
+                <h2>Studio Information</h2>
+
+                <dl class="metadata">
+
+                    <dt>Founded</dt>
+                    <dd>1985</dd>
+
+                    <dt>Country</dt>
+                    <dd>Japan</dd>
+
+                    <dt>Headquarters</dt>
+                    <dd>Tokyo, Japan</dd>
+
+                    <dt>Industry</dt>
+                    <dd>Animation</dd>
+
+                    <dt>Founders</dt>
+                    <dd>
+                        Hayao Miyazaki, Isao Takahata and Toshio Suzuki
+                    </dd>
+
+                    <dt>Animation Style</dt>
+                    <dd>Traditional animation</dd>
+
+                </dl>
+
+                <h2>Studio Highlights</h2>
+
+                <div class="studio-stats">
+
+                    <div class="stat">
+                        <h3>1985</h3>
+                        <p>Year founded</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>2</h3>
+                        <p>Best Animated Feature Oscars</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>8</h3>
+                        <p>Films in our gallery</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>Japan</h3>
+                        <p>Country of origin</p>
+                    </div>
+
+                </div>
+
+                <h2>Explore More</h2>
+
+                <p>
+                    Discover some of Studio Ghibli's most beloved
+                    films in our gallery.
+                </p>
+
+                <a class="btn-solid theme-primary" href="index.html#gallery">
+                    Browse films
+                </a>
+
+                <p>
+                    <a href="https://www.ghibli.jp/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Official Studio Ghibli website
+                    </a>
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <span>The Ghibli Gallery</span>
+        <span>Unofficial student project · 2026</span>
+    </footer>
+
+</body>
+
+</html>
