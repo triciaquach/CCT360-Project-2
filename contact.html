@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Contact us | The Ghibli Gallery</title>
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a class="brand" href="index.html">The Ghibli Gallery</a>
+
+    <button id="menuOpen" class="menu-open" aria-label="Open navigation">
+      Menu
+    </button>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="detail.html">Film details</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+
+    <div class="actions">
+      <button id="themeToggle" aria-pressed="false">
+        Dark mode
+      </button>
+
+      <span class="badge" aria-live="polite">
+        Saved: <span id="savedCount">0</span>
+      </span>
+    </div>
+  </header>
+
+  <dialog id="menu" class="dialog">
+    <nav aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="detail.html">Film details</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+
+    <button id="menuClose">Close menu</button>
+  </dialog>
+
+  <main class="container">
+
+    <h1>Contact us</h1>
+
+    <p>Have a question or film suggestion? Send us a message.</p>
+
+    <form id="contactForm">
+
+      <label for="first">First name</label>
+      <input id="first" required class="form-control" autocomplete="given-name">
+
+      <label for="last">Last name</label>
+      <input id="last" required class="form-control" autocomplete="family-name">
+
+      <label for="email">Email</label>
+      <input id="email" type="email" required class="form-control" autocomplete="email">
+
+      <label for="topic">Topic</label>
+      <select id="topic" required class="form-select">
+        <option value="">Choose a topic</option>
+        <option>Film suggestion</option>
+        <option>Gallery inquiry</option>
+        <option>Other</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea
+        id="message"
+        maxlength="500"
+        required
+        class="form-control"
+        rows="5"
+        aria-describedby="counter"
+      ></textarea>
+
+      <p id="counter" aria-live="polite">
+        0 / 500 characters
+      </p>
+
+      <label>
+        <input type="checkbox" required>
+        I consent to providing this information for this demo.
+      </label>
+
+      <button class="btn-solid theme-primary" type="submit">
+        Send
+      </button>
+
+      <p id="formStatus" role="status"></p>
+
+    </form>
+
+  </main>
+
+  <footer>
+    <span>The Ghibli Gallery</span>
+    <span>Unofficial student project · 2026</span>
+  </footer>
+
+</body>
+
+</html>
